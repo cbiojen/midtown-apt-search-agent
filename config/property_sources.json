@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Nine15 Midtown",
+    "urls": [
+      "https://floorplans.nine15midtown.com/models?building_id=1",
+      "https://floorplans.nine15midtown.com/models?building_id=2"
+    ],
+    "parser": "parse_nine15",
+    "mode": "body_text"
+  },
+  {
+    "name": "MAA Midtown",
+    "urls": ["https://www.maac.com/georgia/atlanta/maa-midtown/"],
+    "parser": "parse_maa_midtown",
+    "mode": "body_text"
+  },
+  {
+    "name": "The Hue Midtown",
+    "urls": ["https://www.thehuemidtown.com/floor-plans/"],
+    "parser": "parse_hue",
+    "mode": "body_text"
+  },
+  {
+    "name": "Hanover Midtown",
+    "urls": ["https://livehanovermidtown.com/floorplans/"],
+    "parser": "parse_hanover",
+    "mode": "hanover_cards"
+  }
+]
